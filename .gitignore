@@ -1,0 +1,19 @@
+catboost_info/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+
+# личные черновые заметки
+Ideas.md
+REPORT.md
+
+
+
