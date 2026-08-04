@@ -9,3 +9,4 @@ optuna==4.9.0
 notebook
 nbconvert
 nbformat
+ipywidgets
